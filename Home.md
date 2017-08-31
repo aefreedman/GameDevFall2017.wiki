@@ -8,7 +8,7 @@
 ## [Download Unity](https://store.unity.com/download?ref=personal)
 - You should be using version `2017.1.0f3`
 
-## [Create a JetBrains Student account](https://www.jetbrains.com/student/)
+## [Create a JetBrains student account](https://www.jetbrains.com/student/)
 - Make sure to sign up using your @nyu.edu email
 
 ## [Download JetBrains Rider](https://www.jetbrains.com/rider/)
