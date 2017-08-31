@@ -3,7 +3,7 @@
 ## [Join the Slack](https://join.slack.com/t/gamedevfall2017/signup)
 - Use your @nyu.edu email address to sign up. Every Slack team uses a separate account (but accounts using the same address will share user settings).
 - I will use this for class communications
-- Use the desktop and mobile clients https://slack.com/downloads
+- [Download the desktop or mobile client](https://slack.com/downloads)
 
 ## [Download Unity](https://store.unity.com/download?ref=personal)
 - You should be using version `2017.1.0f3`
