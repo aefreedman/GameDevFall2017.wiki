@@ -1,4 +1,4 @@
-# Do this before the first day of class
+# Do the following before the first day of class
 
 ## [Join the Slack](https://join.slack.com/t/gamedevfall2017/signup)
 - Use your @nyu.edu email address to sign up. Every Slack team uses a separate account (but accounts using the same address will share user settings).
