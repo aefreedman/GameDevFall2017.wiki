@@ -15,6 +15,9 @@
 - You should be using version `2017.1.1`
 
 ## [Download GitKraken](gitkraken.com)
+- You will need to make an account
+
+## Make a GitHub account
 
 # RESOURCES
 ## Quick Info
