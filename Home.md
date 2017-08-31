@@ -1,5 +1,5 @@
 # JOIN SLACK:
-_[gamedevfall2017.slack.com](http://gamedev2017.slack.com)_
+_[Class Slack](https://join.slack.com/t/gamedevfall2017/signup)_
 - Use your @nyu.edu email address to sign up. Every Slack team uses a separate account (but accounts using the same address will share user settings).
 - I will use this for class communications
 - Use the desktop and mobile clients https://slack.com/downloads
