@@ -1,23 +1,27 @@
 # Do the following before the first day of class
 
-## [Join the Slack](https://join.slack.com/t/gamedevfall2017/signup)
-- Use your @nyu.edu email address to sign up
-- I will use this for class communications
-- [Download the desktop or mobile client](https://slack.com/downloads)
+1.  [Join the Slack](https://join.slack.com/t/gamedevfall2017/signup)
+  - Use your @nyu.edu email address to sign up
+  - I will use this for class communications
+  - [Download the desktop or mobile client](https://slack.com/downloads)
 
-## [Download Unity](https://store.unity.com/download?ref=personal)
-- You should be using version `2017.1.0f3`
+2. [Download Unity](https://store.unity.com/download?ref=personal)
+  - You should be using version `2017.1.0f3`
 
-## [Create a JetBrains student account](https://www.jetbrains.com/student/)
-- Make sure to sign up using your @nyu.edu email
+3. [Create a JetBrains student account](https://www.jetbrains.com/student/)
+  - Make sure to sign up using your @nyu.edu email
 
-## [Download JetBrains Rider](https://www.jetbrains.com/rider/)
-- You should be using version `2017.1.1`
+4. [Download JetBrains Rider](https://www.jetbrains.com/rider/)
+  - You should be using version `2017.1.1`
 
-## [Download GitKraken](gitkraken.com)
-- You will need to make an account
+5. [Download GitKraken](gitkraken.com)
+ - You will need to make an account
 
-## Make a GitHub account
+6. Make a GitHub account
+
+
+***
+
 
 # RESOURCES
 ## Quick Info
