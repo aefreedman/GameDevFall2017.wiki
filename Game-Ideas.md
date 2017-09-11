@@ -13,3 +13,5 @@ Mattias Lambert - https://gamedevfall2017.slack.com/files/mattias.lambert/F70MKP
 andrew dembling [emoji fighting game](https://gamedevfall2017.slack.com/files/U6Z3PF6CD/F709QPRMW/-.txt)
 
 Sylvan Gu - https://gamedevfall2017.slack.com/files/U6ZKM9Q3Y/F713LDRCM/falling_numbers.txt
+
+Parker Hollingsworth: (Parker's Game Idea)[https://gamedevfall2017.slack.com/files/U6Z3QS6QM/F7161MBLL/parker_s_game_idea.txt]
