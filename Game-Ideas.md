@@ -19,3 +19,5 @@ Parker Hollingsworth: [Parker's Game Idea](https://gamedevfall2017.slack.com/fil
 Willy Wheeler - [my game idea](https://gamedevfall2017.slack.com/files/U6Y9V6DC0/F7145E6RY/-.txt)
 
 Michael Cleary - https://gamedevfall2017.slack.com/files/U6YST9GP5/F70D5REUR/game_proposal.txt
+
+Patrick Perkins - [game idea] (https://slack-files.com/T6VGGEXA5-F708MUNE4-f400bdfa15)
