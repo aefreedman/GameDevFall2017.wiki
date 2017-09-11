@@ -9,3 +9,5 @@ jimi: [game plan](https://gamedevfall2017.slack.com/files/U6ZJTC5SB/F71UH3WP9/Un
 Carlos Michael Rodriguez - https://gamedevfall2017.slack.com/files/U6XDR829L/F720AT7DM/sep6brainstorm.txt
 
 Mattias Lambert - https://gamedevfall2017.slack.com/files/mattias.lambert/F70MKP6KZ/mattiasgameidea.txt
+
+andrew dembling [emoji fighting game](https://gamedevfall2017.slack.com/files/U6Z3PF6CD/F709QPRMW/-.txt)
