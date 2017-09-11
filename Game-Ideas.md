@@ -16,4 +16,4 @@ Sylvan Gu - https://gamedevfall2017.slack.com/files/U6ZKM9Q3Y/F713LDRCM/falling_
 
 Parker Hollingsworth: [Parker's Game Idea](https://gamedevfall2017.slack.com/files/U6Z3QS6QM/F7161MBLL/parker_s_game_idea.txt)
 
-Willy Wheeler - [my game idea] (https://gamedevfall2017.slack.com/files/U6Y9V6DC0/F7145E6RY/-.txt)
+Willy Wheeler - [my game idea](https://gamedevfall2017.slack.com/files/U6Y9V6DC0/F7145E6RY/-.txt)
