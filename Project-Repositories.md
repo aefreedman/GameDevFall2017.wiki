@@ -6,3 +6,5 @@ Michael Cleary https://github.com/swim2see/Wario_prototype.git
 Carlos Michael Rodriguez - [repo](https://github.com/cmr624/kitchen_prototype.git)
 
 Sylvan Gu https://github.com/sylvangu/fallingNumbers
+
+Charles Dickstein [My Repo](https://github.com/charleswdickstein/GameDevGame)
