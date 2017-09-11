@@ -11,3 +11,5 @@ Carlos Michael Rodriguez - https://gamedevfall2017.slack.com/files/U6XDR829L/F72
 Mattias Lambert - https://gamedevfall2017.slack.com/files/mattias.lambert/F70MKP6KZ/mattiasgameidea.txt
 
 andrew dembling [emoji fighting game](https://gamedevfall2017.slack.com/files/U6Z3PF6CD/F709QPRMW/-.txt)
+
+Sylvan Gu - https://gamedevfall2017.slack.com/files/U6ZKM9Q3Y/F713LDRCM/falling_numbers.txt
