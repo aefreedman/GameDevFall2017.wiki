@@ -8,3 +8,5 @@ Carlos Michael Rodriguez - [repo](https://github.com/cmr624/kitchen_prototype.gi
 Sylvan Gu https://github.com/sylvangu/fallingNumbers
 
 Charles Dickstein [My Repo](https://github.com/charleswdickstein/GameDevGame)
+
+Patrick Perkins [Repo](https://github.com/pogperk/PLPGameDev2017.git)
