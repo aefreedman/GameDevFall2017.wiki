@@ -20,4 +20,4 @@ Willy Wheeler - [my game idea](https://gamedevfall2017.slack.com/files/U6Y9V6DC0
 
 Michael Cleary - https://gamedevfall2017.slack.com/files/U6YST9GP5/F70D5REUR/game_proposal.txt
 
-Patrick Perkins - [game idea] (https://slack-files.com/T6VGGEXA5-F708MUNE4-f400bdfa15)
+Patrick Perkins - https://slack-files.com/T6VGGEXA5-F708MUNE4-f400bdfa15
