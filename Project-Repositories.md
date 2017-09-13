@@ -15,3 +15,5 @@ Patrick Perkins [Repo](https://github.com/pogperk/PLPGameDev2017.git)
 Andrew Dembling https://github.com/andrewdembling/dembling_prototype
 
 Parker Hollingsworth [Repository](https://github.com/pah351/Parkers-Game)
+
+Alexandra Lu - https://github.com/Alexandra-Lu/GameDev2017Repo
