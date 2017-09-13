@@ -17,3 +17,5 @@ Andrew Dembling https://github.com/andrewdembling/dembling_prototype
 Parker Hollingsworth [Repository](https://github.com/pah351/Parkers-Game)
 
 Alexandra Lu - https://github.com/Alexandra-Lu/GameDev2017Repo
+
+Jimi Stine - [Repo](https://github.com/jimistine/Stine_GameDev.git)
