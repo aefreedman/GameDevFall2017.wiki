@@ -10,7 +10,7 @@ Sylvan Gu https://github.com/sylvangu/fallingNumbers
 
 Charles Dickstein [My Repo](https://github.com/charleswdickstein/GameDevGame)
 
-Patrick Perkins [Repo](https://github.com/pogperk/PLPGameDev2017.git)
+Patrick Perkins [Repo](https://github.com/pogperk/GameDev2017.git)
 
 Andrew Dembling https://github.com/andrewdembling/dembling_prototype
 
