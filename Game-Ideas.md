@@ -6,7 +6,7 @@ Charles Dickstein (cd1936): [Charlie's Game Idea](https://gamedevfall2017.slack.
 
 jimi: [game plan](https://gamedevfall2017.slack.com/files/U6ZJTC5SB/F71UH3WP9/Untitled.txt)
 
-Carlos Michael Rodriguez - [sep6brainstorm.txt](https://gamedevfall2017.slack.com/files/U6XDR829L/F74C5FGPL/sep6brainstorm.txt)
+Carlos Michael Rodriguez - [sep6brainstorm.txt](https://gamedevfall2017.slack.com/files/U6XDR829L/F73PV9UE4/sep6brainstorm.txt)
 
 Mattias Lambert - https://gamedevfall2017.slack.com/files/mattias.lambert/F70MKP6KZ/mattiasgameidea.txt
 
