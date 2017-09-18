@@ -23,3 +23,5 @@ Jimi Stine - [Repo](https://github.com/jimistine/Stine_GameDev.git)
 Sammy Hooper https://github.com/Sammyhooper/GameDevCoolGameProject
 
 Mattias Lambert [Repo]https://github.com/httpirl/MattiasGameDevGame
+
+Michael Ipovich [Repo]https://github.com/MichaelIpovich/Seven-Hills
