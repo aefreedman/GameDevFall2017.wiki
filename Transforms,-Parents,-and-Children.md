@@ -1,0 +1,5 @@
+The official Unity [documentation](https://docs.unity3d.com/Manual/Transforms.html) for Transforms includes all of the information that you need to know about how Parent/Child relationships work in Unity. In the most basic sense, parent/child relationships only affect the GameObjects' _positions_. All other interactions or information on those GameObjects are still unique to each GameObject _unless you do something to make them interact_ (like writing code that does so).
+
+The documentation uses a very good metaphor to explain the relationship: a parent object is like the body, and the child objects are like the limbs. If the body moves, so do the limbs, but if the limbs move, they might not move the body.
+
+Also remember that any child object's `Transform.position` is **relative** to its parent, and this position is **scaled** by its parent's scale.
