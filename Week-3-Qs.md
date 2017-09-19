@@ -1,11 +1,22 @@
-I'm struggling to make a scrolling background. Namely, I'm trying to make a scrolling background that scrolls at a rate connected to a global variable "speed" that will be changed by another class. -Parker
+# Unity Basics
 
-Whats the proper way to clamp velocity on an object while still allowing it to jump functionally? Can you clamp velocity in a specific direction / on a vector? ----- Mattias Lambert
+* Parent and child objects, and how to differentiate behaviors between them -Alex
+    * See [[Transforms, Parents, and Children]]
 
-What's a logical and scalable way to structure and keep track of player interactions with a variety of items throughout the scene? - jimi
+# Player Controllers / Game Feel
 
-Parent and child objects, and how to differentiate behaviors between them -Alex
-See [[Transforms, Parents, and Children]]
+* What's a logical and scalable way to structure and keep track of player interactions with a variety of items throughout the scene? - jimi
+* Whats the proper way to clamp velocity on an object while still allowing it to jump functionally? Can you clamp velocity in a specific direction / on a vector? ----- Mattias Lambert
+
+# Features
+
+ * I'm struggling to make a scrolling background. Namely, I'm trying to make a scrolling background that scrolls at a rate connected to a global variable "speed" that will be changed by another class. -Parker
+
+
+
+
+
+
 
 Carlos-Michael - cmr624 - Questions
 1. a. What is the "logic" (scripting) of a general scene in Unity?  
