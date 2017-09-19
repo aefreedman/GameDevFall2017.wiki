@@ -5,6 +5,7 @@ Whats the proper way to clamp velocity on an object while still allowing it to j
 What's a logical and scalable way to structure and keep track of player interactions with a variety of items throughout the scene? - jimi
 
 Parent and child objects, and how to differentiate behaviors between them -Alex
+See [[Transforms, Parents, and Children]]
 
 Carlos-Michael - cmr624 - Questions
 1. a. What is the "logic" (scripting) of a general scene in Unity?  
