@@ -9,6 +9,7 @@
 # FAQ
 
 * [[Week 3 Qs]]
+* [[Transforms, Parents, and Children]]
 
 # Lecture Resources
 
