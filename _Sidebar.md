@@ -10,6 +10,7 @@
 
 * [[Week 3 Qs]]
 * [[Transforms, Parents, and Children]]
+* [[ProTips]]
 
 # Lecture Resources
 
