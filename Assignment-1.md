@@ -14,6 +14,8 @@ Patrick Perkins - https://pog.itch.io/dev-proto
 
 Sammy Hooper:  https://sammyhooper.itch.io/seal-fighter-bloodlust
 
+Parker Hollingsworth: https://parkerhnc.itch.io/marathon?secret=bBgzpjddxQ1cmEFKyz56wcMuPs
+
 Michael Ipovich https://michaelipovich.itch.io/knights7
 
 Brendy Marquardt:  https://thegroove.itch.io/cold-feet-v1
