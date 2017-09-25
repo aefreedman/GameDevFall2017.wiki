@@ -5,3 +5,5 @@ Carlos-Michael Rodriguez - [itch.io current build](https://cmr624.itch.io/kitche
 Michael Cleary: https://mjc886.itch.io/wario-prototype-1
 
 Willy Wheeler: [current build](https://willywheeler.itch.io/quiz-game)
+
+Alexandra Lu - https://alexandralu.itch.io/klepto-cat
