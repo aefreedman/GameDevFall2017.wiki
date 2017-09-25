@@ -13,3 +13,5 @@ Jimi Stine - [itch.io build 9.25](https://ramshackle.itch.io/stine-game-dev)
 Patrick Perkins - https://pog.itch.io/dev-proto
 
 Sammy Hooper:  https://sammyhooper.itch.io/seal-fighter-bloodlust
+
+Michael Ipovich https://michaelipovich.itch.io/knights7
