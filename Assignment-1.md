@@ -2,7 +2,7 @@
 
 Carlos-Michael Rodriguez - [oct2](https://cmr624.itch.io/kitchen-prototype?secret=pwlJNBL1OodmS3exHzPc4W3h8)
 
-Michael Cleary: https://mjc886.itch.io/wario-prototype-1
+Michael Cleary: [build](https://mjc886.itch.io/wario-prototype-2)
 
 Willy Wheeler: [current build](https://willywheeler.itch.io/quiz-game)
 
