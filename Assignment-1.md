@@ -6,7 +6,7 @@ Michael Cleary: https://mjc886.itch.io/wario-prototype-1
 
 Willy Wheeler: [current build](https://willywheeler.itch.io/quiz-game)
 
-Alexandra Lu - https://alexandralu.itch.io/klepto-cat
+Alexandra Lu - https://alexandralu.itch.io/klepto-cat-version-2
 
 Jimi Stine - [itch.io build 9.25](https://ramshackle.itch.io/stine-game-dev)
 
