@@ -1,6 +1,7 @@
 Mattias Lambert - https://0x90ml.itch.io/mattiaslambertgamedev
 
-Carlos-Michael Rodriguez - [sep26](https://cmr624.itch.io/kitchen-prototype?secret=pwlJNBL1OodmS3exHzPc4W3h8)[oct2] (https://cmr624.itch.io/kitchen-prototype-oct-2?secret=H8W4sSmKQnzXo5Zlk2OM4VBvDcE)
+Carlos-Michael Rodriguez - [sep26](https://cmr624.itch.io/kitchen-prototype?secret=pwlJNBL1OodmS3exHzPc4W3h8) 
+[oct2](https://cmr624.itch.io/kitchen-prototype-oct-2?secret=H8W4sSmKQnzXo5Zlk2OM4VBvDcE)
 
 
 Michael Cleary: https://mjc886.itch.io/wario-prototype-1
