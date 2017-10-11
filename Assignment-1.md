@@ -16,6 +16,6 @@ Sammy Hooper:  https://sammyhooper.itch.io/seal-fighter-bloodlust
 
 Parker Hollingsworth: https://parkerhnc.itch.io/marathon?secret=bBgzpjddxQ1cmEFKyz56wcMuPs
 
-Michael Ipovich https://michaelipovich.itch.io/knights7
+Michael Ipovich https://michaelipovich.itch.io/knighttesting
 
 Brendy Marquardt:  https://thegroove.itch.io/cold-feet-v1
