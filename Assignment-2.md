@@ -11,3 +11,5 @@ Michael Cleary - [erm](https://mjc886.itch.io/oops)
 Willy Wheeler - [current built](https://willywheeler.itch.io/quiz-game)
 
 Patrick Perkins - [build](https://pog.itch.io/prototype-11)
+
+Michael Ipovich - [current] (https://michaelipovich.itch.io/knight-animation-test)
