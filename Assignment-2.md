@@ -17,3 +17,5 @@ Michael Ipovich - [current] https://michaelipovich.itch.io/knight-animation-test
 Alexandra Lu - https://alexandralu.itch.io/klepto-cat-
 
 Brendy Marquardt - https://thegroove.itch.io/cold-feet-v1
+
+Sammy Hooper - https://sammyhooper.itch.io/seal-fighter-bloodlust
