@@ -13,3 +13,5 @@ Willy Wheeler - [current built](https://willywheeler.itch.io/quiz-game)
 Patrick Perkins - [build](https://pog.itch.io/prototype-12)
 
 Michael Ipovich - [current] https://michaelipovich.itch.io/knight-animation-test
+
+Alexandra Lu - https://alexandralu.itch.io/klepto-cat-
