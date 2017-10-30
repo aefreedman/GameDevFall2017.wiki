@@ -27,3 +27,9 @@ Mattias Lambert [Repo]https://github.com/httpirl/MattiasGameDevGame
 Michael Ipovich [Repo](https://github.com/MichaelIpovich/Seven-Hills)
 
 Jeremy Huml - [Repo] https://github.com/pengie9290/Legend-of-Kitten
+
+***
+
+Sylvan Gu https://github.com/sylvangu/fallingNumbers
+
+Charles Dickstein [My Repo](https://github.com/charleswdickstein/GameDevGame)
