@@ -19,3 +19,5 @@ Alexandra Lu - https://alexandralu.itch.io/klepto-cat-
 Brendy Marquardt - https://thegroove.itch.io/cold-feet-v1
 
 Sammy Hooper - https://sammyhooper.itch.io/seal-fighter-bloodlust
+
+Carlos-Michael Rodriguez - [build] https://cmr624.itch.io/kitchen-audiovisual-prototype
