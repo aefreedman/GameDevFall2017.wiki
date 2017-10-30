@@ -25,3 +25,5 @@ Sammy Hooper https://github.com/Sammyhooper/GameDevCoolGameProject
 Mattias Lambert [Repo]https://github.com/httpirl/MattiasGameDevGame
 
 Michael Ipovich [Repo](https://github.com/MichaelIpovich/Seven-Hills)
+
+Jeremy Huml - [Repo] https://github.com/pengie9290/Legend-of-Kitten
