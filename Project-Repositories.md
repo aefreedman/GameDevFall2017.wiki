@@ -2,7 +2,7 @@ Aaron [GitKrakenRepo](https://github.com/aefreedman/GameDevGitKrakenTutorial2017
 
 Willy [ProjectRepo](https://github.com/WillyWheeler/GameSpace.git)
 
-Michael Cleary https://github.com/swim2see/Wario_prototype.git
+Michael Cleary - [repo](https://github.com/swim2see/gamedev2017wario_ware_github)
 
 Carlos Michael Rodriguez - [repo](https://github.com/cmr624/kitchen_prototype.git)
 
