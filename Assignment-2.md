@@ -8,7 +8,7 @@ Parker Hollingsworth - [Assignment 2](https://parkerhnc.itch.io/marathon?secret=
 
 Michael Cleary - [audiovisual](https://mjc886.itch.io/warioware-audiovisual) 
    
-Willy Wheeler - [current built](https://willywheeler.itch.io/quiz-game)
+Willy Wheeler - [current build](https://willywheeler.itch.io/quiz-game)
 
 Patrick Perkins - [build](https://pog.itch.io/proto-13)
 
