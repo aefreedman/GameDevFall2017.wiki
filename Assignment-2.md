@@ -10,7 +10,7 @@ Michael Cleary - [audiovisual](https://mjc886.itch.io/warioware-audiovisual)
    
 Willy Wheeler - [current build](https://willywheeler.itch.io/quiz-game)
 
-Patrick Perkins - [build](https://pog.itch.io/proto-14)
+Patrick Perkins - [build](https://pog.itch.io/proto-13)
 
 Michael Ipovich - [current] https://michaelipovich.itch.io/knight-animation-test
 
