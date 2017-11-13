@@ -6,10 +6,6 @@ Michael Cleary - [repo](https://github.com/swim2see/gamedev2017wario_ware_github
 
 Carlos Michael Rodriguez - [repo](https://github.com/cmr624/kitchen_prototype.git)
 
-Sylvan Gu https://github.com/sylvangu/fallingNumbers
-
-Charles Dickstein [My Repo](https://github.com/charleswdickstein/GameDevGame)
-
 Patrick Perkins [Repo](https://github.com/pogperk/GameDev2017.git)
 
 Andrew Dembling https://github.com/andrewdembling/dembling_prototype
