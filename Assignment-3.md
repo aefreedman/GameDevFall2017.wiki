@@ -1,4 +1,4 @@
-Patrick Perkins - [Build](https://pog.itch.io/proto-14)
+Patrick Perkins - [Build](https://pog.itch.io/assignment-3)
 
 Jimi Stine - [Assignment 3](https://ramshackle.itch.io/three-rooms-final-pototype)
 
