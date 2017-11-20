@@ -13,3 +13,5 @@ Willy Wheeler - [current build](https://willywheeler.itch.io/final-build))
 Michael Cleary - [debug day 2](https://mjc886.itch.io/wario-debug-2) 
 
 Mattias Lambert [Game](https://0x90ml.itch.io/evadempolish)
+
+Michael Ipovich - [assignment 2](https://michaelipovich.itch.io/asteroid)
