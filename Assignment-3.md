@@ -14,6 +14,6 @@ Michael Cleary - [debug day 3](https://mjc886.itch.io/wario-debug-prototype)
 
 Mattias Lambert [Game](https://0x90ml.itch.io/evadempolish)
 
-Michael Ipovich - [assignment 3 (not ready yet)](https://michaelipovich.itch.io/asteroid)
+Michael Ipovich - [assignment 3 (not ready yet)](https://michaelipovich.itch.io/asteroidtest)
 
 Alexandra Lu - https://alexandralu.itch.io/prototype-3-klepto-cat
