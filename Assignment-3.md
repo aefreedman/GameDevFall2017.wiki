@@ -17,3 +17,5 @@ Mattias Lambert [Game](https://0x90ml.itch.io/evadempolish)
 Michael Ipovich - [assignment 3 (not ready yet)](https://michaelipovich.itch.io/asteroidtest)
 
 Alexandra Lu - https://alexandralu.itch.io/prototype-3-klepto-cat
+
+Sammy Hooper - https://sammyhooper.itch.io/sealfighterbloodlust2
