@@ -10,7 +10,7 @@ Jeremy Huml - https://jh5293.itch.io/legend-of-kitten
 
 Willy Wheeler - [current build](https://willywheeler.itch.io/final-build))
 
-Michael Cleary - [debug day 3](https://mjc886.itch.io/wario-debug-prototype) 
+Michael Cleary - [final](https://mjc886.itch.io/not-wario-final) 
 
 Mattias Lambert [Game](https://0x90ml.itch.io/evadempolish)
 
