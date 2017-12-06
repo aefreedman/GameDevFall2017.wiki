@@ -27,6 +27,7 @@
 ## Quick Info
 - [Unity cheat sheet](http://radiatoryang.github.io/unity-cheat-sheet/) by Robert Yang and Ramsey Nasser
 - [Catlike Coding](http://catlikecoding.com/unity/tutorials/)
+- [P4Merge](https://www.perforce.com/downloads/visual-merge-tool)
 
 ## References
 - [Unity Documentation](http://docs.unity3d.com/Manual/index.html)
