@@ -22,4 +22,4 @@ Sammy Hooper - https://sammyhooper.itch.io/seal-fighter-bloodlust
 
 Carlos-Michael Rodriguez - [build](https://cmr624.itch.io/kitchen-audiovisual-prototype)
 
-Andrew Dembling https://andrewdembling.itch.io/emoji-roll
+Andrew Dembling https://andrewdembling.itch.io/emoji-roll or https://andrewdembling.itch.io/almostdone
