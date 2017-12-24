@@ -19,3 +19,5 @@ Michael Ipovich - [assignment 3](https://michaelipovich.itch.io/spacetest6)
 Alexandra Lu - https://alexandralu.itch.io/prototype-3-klepto-cat
 
 Sammy Hooper - https://sammyhooper.itch.io/seal-fighter-bloodlust-game
+
+Andrew Dembling https://andrewdembling.itch.io/eemojiroll
