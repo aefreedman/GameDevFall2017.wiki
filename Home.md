@@ -6,16 +6,17 @@
   - [Download the desktop or mobile client](https://slack.com/downloads)
 
 2. [Download Unity](https://store.unity.com/download?ref=personal)
-  - You should be using version `2017.1.1`
+  - You should be using version `2017.3`
 
 3. [Create a JetBrains student account](https://www.jetbrains.com/student/)
   - Make sure to sign up using your @nyu.edu email
 
 4. [Download JetBrains Rider](https://www.jetbrains.com/rider/)
-  - You should be using version `2017.1.1`
+  - You should be using version `2017.3`
 
-5. [Download GitKraken](gitkraken.com)
+5. [Download SourceTree](https://www.sourcetreeapp.com)
  - You will need to make an account
+ - Connect your GitHub account after you install the app
 
 6. Make a GitHub account
 
